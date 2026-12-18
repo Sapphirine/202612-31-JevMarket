@@ -18,6 +18,8 @@ npm run dev
 
 Open [the local demo](http://127.0.0.1:5180/?demo=1). Select NVDA, open a grouped news marker and switch between stories. The demo uses [synthetic candles and news](frontend/workplace/src/demo.ts) and a prepared assistant response. It needs no API keys. For live data, use the same address without `?demo=1` after starting the backend below.
 
+To stop the local demo, press `Ctrl+C` in the terminal running Vite.
+
 ## Reproduce the report
 
 All remaining commands start at the repository root. Use Python 3.12 on Linux or macOS.
